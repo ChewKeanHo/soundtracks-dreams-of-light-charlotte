@@ -1,19 +1,26 @@
-# [MUSIC_TITLE_HERE] | (Holloway) Chew, Kean Ho's Soundtracks
+# Dreams of Light - Charlotte | (Holloway) Chew, Kean Ho's Soundtracks
 
 [![chewkeanho-soundtracks](Thumbnails/video-thumbnail.jpg)](#)
 
-[MARKETING DESCRIPTION HERE]
+After some great refinement, this is what I considered the best version among
+all its series. Here is another celtic vocal soundtrack for the exploratory
+journey.
 
 ```
-#electronicmusic #soundtrack
+#soundtrack #celticpop #uplifting #irish #femalevocal
 
-DO a $(stat TO/FILE) and then remove unnecessary filesystem info HERE
+  File: Audios/Dreams-of-Light-Charlotte.mp3
+  Size: 10373120        Blocks: 20264      IO Block: 4096   regular file
+Access: 2025-11-04 07:04:55.368302331 +0800
+Modify: 2025-11-04 07:05:00.840324487 +0800
+Change: 2025-11-04 07:05:00.840324487 +0800
+ Birth: 2025-05-31 15:05:33.721364676 +0800
 
-On Published Date: YYYY-MM-DD
-On YouTube since : YYYY-MM-DD
+On Published Date: 2025-06-21
+On YouTube since : 2025-09-07
 ```
 
-[YouTube](#)
+[YouTube](https://www.youtube.com/watch?v=kUdS7TZrWHE)
 
 * [Agreed GIMP License](.internals/terms-of-services/GimpORG_License.pdf)
 * [Agreed GIMP Privacy Policy](.internals/privacy-policy/GimpORG-Privacy-Policy.pdf)
@@ -46,9 +53,9 @@ follows:
 
 ```
 --------------------------------------------------------------------------------
-Title  : [MUSIC_TITLE_HERE]
+Title  : Dreams of Light - Charlotte
 Artist : (Holloway) Chew, Kean Ho + UDIO
-SKU    : chewkeanho-soundtracks-[SKU_HERE]
+SKU    : chewkeanho-soundtracks-dreams-of-light-charlotte
 License: (Holloway) Chew, Kean Ho's Proprietary License
 Procure: Coming Soon
 --------------------------------------------------------------------------------
